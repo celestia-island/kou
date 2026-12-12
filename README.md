@@ -49,7 +49,7 @@ Three things set it apart from a bare PTY wrapper:
   capable terminal through the kitty (`kitty2`) or iTerm2 graphics protocol — so
   wezterm / kitty / iTerm2 / Ghostty render the real pixels inline.
 
-## Quick Start
+## Quick start
 
 ### CLI
 
@@ -191,10 +191,6 @@ cargo test --all-features
 
 </details>
 
-## License
-
-SySL-1.0 (Synthetic Source License). See [LICENSE](./LICENSE) or the [SySL website](https://sysl.celestia.world).
-
 ## MCP Server Deployment
 
 For production or long-running MCP deployments (e.g. with opencode, Claude Desktop, or other MCP clients), we recommend using an **auto-restart wrapper** to keep the MCP server alive across updates and transient failures without interrupting the client session.
@@ -215,4 +211,8 @@ done
 4. To restart after updating the binary: `kill $(pgrep -f "kou mcp" | head -1)`
 
 ### Integration with malkuth
+
+## License
+
+SySL-1.0 (Synthetic Source License). See [LICENSE](./LICENSE) or the [SySL website](https://sysl.celestia.world).
 
