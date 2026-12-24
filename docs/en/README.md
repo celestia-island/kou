@@ -43,7 +43,7 @@ Three things set it apart from a bare PTY wrapper:
 - **Build-time font fetching.** kou pre-downloads one font per script into a
   shared cache at build time. Override families or pin local files via
   environment variables; route downloads through an HTTP(S) proxy when behind
-  a restrictive network. See [Fonts & fetching](#fonts--fetching) for the
+  a restrictive network. See [Fonts & fetching](#fonts-fetching) for the
   full list.
 - **Inband graphics.** A frame can be rasterised to PNG, or described to a
   capable terminal through the kitty (`kitty2`) or iTerm2 graphics protocol — so
